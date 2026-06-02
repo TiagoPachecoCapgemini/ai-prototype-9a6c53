@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zombie Sweeper</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Zombie Sweeper</h1>
+        <div class="header">
+            <div class="status-box">
+                <span class="icon">🧠</span>
+                <span id="zombies-left">10</span>
+            </div>
+            <button id="restart-button">🌻 Restart</button>
+            <div class="status-box">
+                <span class="icon">⏱️</span>
+                <span id="timer">0</span>
+            </div>
+        </div>
+        <div id="game-board" class="game-board"></div>
+        <div id="game-over-message" class="game-over-message hidden">
+            <p id="message-text"></p>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
